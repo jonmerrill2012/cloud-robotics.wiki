@@ -2,3 +2,7 @@
 2. [[Dependencies| Dependencies]]
 3. [[ROS Navigation Stack| ROS Navigation Stack]]
 4. [[Running navigation with Computational Choice| run navigation]]
+5. [[Documentation| Introduction]]
+  1. [[Robot| Robot]]
+  2. [[Diagnostics| Diagnostics]]
+  3. [[Server| Server]]

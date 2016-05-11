@@ -1,4 +1,3 @@
-# cloud-robotics
 ## Dependencies
 
 - Ubuntu 12.04 (Precise)

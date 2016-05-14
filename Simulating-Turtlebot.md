@@ -10,7 +10,7 @@ In another new terminal, run:
 `rosrun cloud_robotics master.py`
 
 ####To simulate switching computation locations, run:
-`rosrun server mockDiagnostics.py`
+`rosrun cloud_robotics mockDiagnostics.py`
 
 ####Or, use the diagnostics tool
 Run:

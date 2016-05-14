@@ -17,7 +17,7 @@ Run:
 `iperf -s`
 
 and
-    `rosrun server diagnose.py`  
+    `rosrun cloud_robotics diagnose.py`  
 
 View navigation and send nav goals through RVIZ:
 `roslaunch turtlebot_rviz_launchers view_navigation.launch --screen`

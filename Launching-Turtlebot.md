@@ -1,8 +1,12 @@
-# Launching (real) Turtlebot with Cloud Robotics' AMCL
-Run `scripts/ros_master_setup.bash <turtlebot's IP address> <local machine's IP address>`
+# Launching (real) Turtlebot with the Cloud Robotics package
+#####Set ROS environment variables
+Run 
+`scripts/ros_master_setup.bash <turtlebot's IP address> <local machine's IP address>` 
+for each terminal that will be used.
 
 On the Turtlebot's machine, run:
 `roslaunch cloud_turtlebot.launch`
+and
 `rosrun cloud_robotics master.py`
 
 On a remote machine, run:

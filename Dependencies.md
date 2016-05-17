@@ -8,6 +8,6 @@
 
 - Turtlebot dependencies: http://wiki.ros.org/turtlebot/Tutorials/hydro/Installation
 - Gazebo: http://gazebosim.org/tutorials?tut=ros_installing
-    - Need models: http://answers.gazebosim.org/question/4399/turtlebot_gazebo-world-not-loading-models/
+    - Install Gazebo models: http://answers.gazebosim.org/question/4399/turtlebot_gazebo-world-not-loading-models/
 
 - Install iPerf: `sudo apt-get install iperf`

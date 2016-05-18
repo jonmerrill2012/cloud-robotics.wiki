@@ -1,4 +1,5 @@
 # Simulating Turtlebot with the Cloud Robotics AMCL
+The following instructions are for running this project on a simulated turtlebot. "Robot" and "Server" are simply two different computers when simulating.
 ### Initial Setup
 See wiki for dependencies. This must be done on both Robot and Server.
 

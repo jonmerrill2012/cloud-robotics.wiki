@@ -2,7 +2,7 @@
 
 - Ubuntu 12.04 (Precise)
 - ROS Hydro Full Desktop, installed via http://wiki.ros.org/hydro/Installation/Ubuntu
-- Install `turtlebot_gazebo`, `turtlebot_navigation`, `turtlebot_bringup`, `ros-hydro-cmake-modules`
+- Install `turtlebot_gazebo`, `turtlebot_navigation`, `turtlebot_bringup`, `ros-hydro-cmake-modules`, `turtlebot_rviz_launchers`
 
 - Clone the `cloud-robotics` package
 

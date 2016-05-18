@@ -35,7 +35,7 @@ This project relies on ROS multi-machine functionality. We have provided a scrip
     `source devel/setup.bash`
 
 #####Start Turtlebot
-On turtlebot:
+On Robot:
 
 - Launch Turtlebot:
   

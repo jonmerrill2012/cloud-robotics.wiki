@@ -1,7 +1,7 @@
 1. [[Home| Home]]
 2. [[Dependencies| Dependencies]]
 3. [[Simulating Turtlebot| Simulating Turtlebot]]
-4. [[Launching Turtlebot| Launching Turtlebot]]
+4. [[Launching Physical Turtlebot| Launching Physical Turtlebot]]
 5. [[Documentation| Introduction]]
   1. [[Robot| Robot]]
   2. [[Diagnostics| Diagnostics]]

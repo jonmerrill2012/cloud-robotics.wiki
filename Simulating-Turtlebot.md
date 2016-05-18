@@ -1,23 +1,72 @@
 # Simulating Turtlebot with the Cloud Robotics AMCL
-#### Start Turtlebot, Gazebo, and AMCL
-Run `roslaunch cloud_robotics sim_turtlebot_nav.launch`
+### Initial Setup
+See wiki for dependencies. This must be done on both Robot and Server.
 
-In a new terminal, run:
-`roslaunch cloud_robotics server_turtlebot_amcl.launch`
-This launches another instance of AMCL.
+- `mkdir cloud-robotics`
+- `cd cloud-robotics`
+- `git clone https://github.com/chonny24/cloud-robotics.git`
+- `mv cloud-robotics src`
+- `cd src`
+- `catkin_init_workspace`
+- `cd ..`
+- `catkin_make`
 
-In another new terminal, run:
-`rosrun cloud_robotics master.py`
+### ROS Remote Master Set Up
+This project relies on ROS multi-machine functionality. We have provided a script to easily configure remote machines. This must be done for each terminal.
+###### On Robot:
+- navigate to src/cloud-robotics/scripts
 
-####To simulate switching computation locations, run:
-`rosrun cloud_robotics mockDiagnostics.py`
+- determine ip address: 
 
-####Or, use the diagnostics tool
-Run:
-`iperf -s`
+    `ifconfig`
+- `bash ros_master_setup.bash <robot ip> <robot ip>`
 
-and
-    `rosrun cloud_robotics diagnose.py`  
+###### On Server:
+- navigate to src/cloud-robotics/scripts
 
-View navigation and send nav goals through RVIZ:
-`roslaunch turtlebot_rviz_launchers view_navigation.launch --screen`
+- determine ip address: 
+
+    `ifconfig`
+- `bash ros_master_setup.bash <robot ip> <server ip>`
+
+### Running the Project
+- Source workspace (for each open terminal): 
+    
+    `source devel/setup.bash`
+###### On Robot:
+
+- Start Gazebo: 
+    
+    `roslaunch cloud_robotics sim_turtlebot_nav.launch`
+- Start our laser scan redirect node:
+
+    `rosrun cloud_robotics redirect.py`
+- Start RVIZ (can be run on either robot or server):
+
+    `roslaunch turtlebot_rviz_launchers view_navigation.launch --screen`
+
+###### On Server:
+- Start the server AMCL demo:
+ 
+    `roslaunch cloud_robotics server_turtlebot_amcl.launch`
+
+###### Diagnostics:
+**Option 1**: Automatic computation location switching
+
+- **On Server**: Start iperf:
+
+    `iperf -s`
+- **On Robot**: Start network diagnostic node:
+
+    `rosrun cloud_robotics diagnose.py <server ip>`
+
+**Option 2**: Manual computation location switching
+
+- **On either Robot or Server**: Start mockDiagnostic node:
+
+    `rosrun cloud_robotics mockDiagnostics.py`
+
+ 
+### Usage
+- In RVIZ, give the turtlebot navigation goals by clicking the 2D Nav Goal button to move the robot around.
+- **For manual computation location switching**: In mockDiagnostics terminal, enter `s` to switch computation to the server; `r` to switch to robot; `q` to quit.
